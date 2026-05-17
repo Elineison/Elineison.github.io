@@ -1,27 +1,10 @@
 # Elineison Portfolio Website
 
-Static GitHub Pages portfolio for `https://elineison.github.io/`.
+Static GitHub Pages portfolio focused on public-safe case studies from video monitoring operations:
 
-## Publish
+- Elevator Dwell Analytics
+- Carona Access Monitoring
+- Sidewalk Safety Monitoring
+- VMS Operations Health Dashboard
 
-Create a public repository named:
-
-```text
-Elineison.github.io
-```
-
-Push this folder to the `main` branch. GitHub Pages will serve it automatically.
-
-## Local Preview
-
-```bash
-cd /home/vms/portfolio_repos/Elineison.github.io
-python3 -m http.server 8088
-```
-
-Open:
-
-```text
-http://127.0.0.1:8088/
-```
-
+The site is intentionally simple and directs recruiters to the repositories where the technical details live.

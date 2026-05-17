@@ -1,12 +1,10 @@
 # Portfolio Assets
 
-Put repository screenshots and short video demos here before publishing:
+Use this folder for screenshots or short demo stills generated from the public-safe case studies.
 
-- `video-analytics-elevator-demo.png`
-- `vms-control-plane-demo.png`
-- `live-stream-gateway-demo.png`
-- `security-ops-monitoring-demo.png`
-- `demo-reel.mp4`
+Suggested names:
 
-The current site works without these files, but real screenshots will make the portfolio stronger.
-
+- `elevator-dwell-analytics.png`
+- `carona-access-monitoring.png`
+- `sidewalk-safety-monitoring.png`
+- `vms-ops-health-dashboard.png`
