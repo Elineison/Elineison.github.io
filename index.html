@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elineison Inacio portfolio: security electronics, Python backend, computer vision, VMS integrations, and observability.">
+  <title>Elineison Inacio | Video Analytics And VMS Engineering</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="signalCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home">Elineison Inacio</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Security electronics + software engineering</p>
+        <h1>Building practical video analytics, VMS integrations, and operations tools.</h1>
+        <p class="hero-copy">
+          I connect 16 years of security electronics experience with Python backend development,
+          computer vision, distributed video systems, and observability.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="https://github.com/Elineison">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="system-panel" aria-label="Video analytics system summary">
+        <div>
+          <span>Workers</span>
+          <strong>4</strong>
+        </div>
+        <div>
+          <span>Demo Cameras</span>
+          <strong>42</strong>
+        </div>
+        <div>
+          <span>Stack</span>
+          <strong>Python</strong>
+        </div>
+        <div>
+          <span>Focus</span>
+          <strong>VMS + AI</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">About</p>
+        <h2>From field operations to backend systems.</h2>
+      </div>
+      <p class="wide-copy">
+        My background is rooted in real security operations: cameras, DVRs, monitoring centers,
+        support routines, and incident response. Today I use that context to build software that
+        makes video systems easier to integrate, monitor, troubleshoot, and evolve.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Skills</p>
+        <h2>Technologies I use in practical systems.</h2>
+      </div>
+      <div class="skill-grid">
+        <span>Python</span>
+        <span>FastAPI</span>
+        <span>OpenCV</span>
+        <span>YOLO</span>
+        <span>Computer Vision</span>
+        <span>REST APIs</span>
+        <span>WebSocket</span>
+        <span>SQLite</span>
+        <span>Linux</span>
+        <span>systemd</span>
+        <span>Observability</span>
+        <span>Git</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Featured Projects</p>
+        <h2>Public demos built from real operational experience.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-analytics">
+            <span>AI</span>
+          </div>
+          <h3>Video Analytics Elevator Demo</h3>
+          <p>FastAPI demo for dwell-time analytics, track state, alert thresholds, cooldowns, and health endpoints.</p>
+          <a href="https://github.com/Elineison/video-analytics-elevator-demo">Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-control">
+            <span>CP</span>
+          </div>
+          <h3>VMS Control Plane Demo</h3>
+          <p>Central catalog for distributed video workers, camera bindings, alert ingestion, and operational governance.</p>
+          <a href="https://github.com/Elineison/vms-control-plane-demo">Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-gateway">
+            <span>GW</span>
+          </div>
+          <h3>Live Stream Gateway Demo</h3>
+          <p>Multi-vendor gateway design that normalizes provider-specific stream routing behind clean APIs.</p>
+          <a href="https://github.com/Elineison/live-stream-gateway-demo">Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-ops">
+            <span>OPS</span>
+          </div>
+          <h3>Security Ops Monitoring Demo</h3>
+          <p>Health snapshots, worker probes, issue classification, and Prometheus-style metrics for video systems.</p>
+          <a href="https://github.com/Elineison/security-ops-monitoring-demo">Repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section split">
+      <div>
+        <p class="eyebrow">Experience</p>
+        <h2>Security systems knowledge with software delivery.</h2>
+      </div>
+      <div class="timeline">
+        <div>
+          <strong>Security Electronics</strong>
+          <span>16 years in field operations, monitoring environments, VMS workflows, and technical support.</span>
+        </div>
+        <div>
+          <strong>Backend And Integration</strong>
+          <span>Python APIs, local runtimes, worker health, alert flows, and multi-vendor camera system abstractions.</span>
+        </div>
+        <div>
+          <strong>Computer Vision</strong>
+          <span>Object detection, tracking concepts, video analytics rules, and operational validation with synthetic demos.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Open to backend, computer vision, and security technology opportunities.</h2>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/Elineison">GitHub</a>
+        <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
