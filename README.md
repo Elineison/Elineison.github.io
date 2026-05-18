@@ -1,10 +1,5 @@
 # Site de Portfólio Elineison
 
-Site estático no GitHub Pages com estudos de caso públicos baseados em operações de monitoramento por vídeo. Dahua/Intelbras é apresentado como uma única família operacional em todas as demos:
+Site estático no GitHub Pages para apresentar sistemas de segurança eletrônica, streaming VMS em tempo real, módulos de detecção e saúde operacional.
 
-- Elevator Dwell Analytics
-- Carona Access Monitoring
-- Sidewalk Safety Monitoring
-- VMS Operations Health Dashboard
-
-O site é simples de propósito e direciona recrutadores para os repositórios, onde ficam os detalhes técnicos.
+O conteúdo representa versões públicas e sanitizadas de sistemas integrados com Hikvision e família Dahua/Intelbras.

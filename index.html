@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de Elineison Inacio: segurança eletrônica, backend Python, análise de elevadores, acesso carona, monitoramento de calçadas, operações Dahua/Intelbras e observabilidade VMS.">
+  <meta name="description" content="Portfólio de Elineison Inacio: segurança eletrônica, backend Python, streaming VMS em tempo real, Hikvision, Dahua/Intelbras, módulos de detecção e saúde operacional.">
   <title>Elineison Inacio | Video Analytics e Operações VMS</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,11 +25,10 @@
     <section class="hero">
       <div class="hero-content">
         <p class="eyebrow">Segurança eletrônica + backend engineering</p>
-        <h1>Desenvolvendo ferramentas de video analytics para operações reais de monitoramento.</h1>
+        <h1>Sistemas integrados para streaming VMS, detecção e saúde operacional.</h1>
         <p class="hero-copy">
-          Transformo experiência de campo com câmeras, controle de acesso e suporte VMS em serviços Python
-          para análise de elevadores, acesso carona, monitoramento de calçadas e saúde operacional,
-          tratando Dahua/Intelbras como uma única família operacional.
+          Desenvolvo serviços Python/FastAPI para conectar streams de vídeo em tempo real, módulos de detecção,
+          eventos, alertas e health checks em operações com Hikvision e família Dahua/Intelbras.
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Ver Estudos de Caso</a>
@@ -39,12 +38,12 @@
       </div>
       <div class="system-panel" aria-label="Resumo do portfólio">
         <div>
-          <span>Experiência</span>
-          <strong>16 anos</strong>
+          <span>Sistemas</span>
+          <strong>VMS</strong>
         </div>
         <div>
-          <span>Domínio</span>
-          <strong>VMS</strong>
+          <span>Vídeo</span>
+          <strong>Tempo real</strong>
         </div>
         <div>
           <span>Stack</span>
@@ -63,10 +62,9 @@
         <h2>Da operação de segurança para sistemas backend.</h2>
       </div>
       <p class="wide-copy">
-        Minha trajetória vem da segurança eletrônica prática: câmeras, DVRs/NVRs, rotinas de controle de acesso,
-        centrais de monitoramento, atendimento a ocorrências e suporte em campo. Trabalho com o ecossistema
-        Dahua/Intelbras como uma única família operacional e uso esse contexto para construir software mais fácil
-        de operar, monitorar e explicar para equipes técnicas.
+        Minha trajetória vem da segurança eletrônica prática: câmeras, DVRs/NVRs, controle de acesso,
+        centrais de monitoramento, atendimento a ocorrências e suporte em campo. Trabalho com Hikvision
+        e com a família Dahua/Intelbras, integrando streams ao vivo, detecções, alertas e diagnóstico operacional.
       </p>
     </section>
 
@@ -81,6 +79,7 @@
         <span>OpenCV</span>
         <span>Fluxos YOLO</span>
         <span>Video Analytics</span>
+        <span>Hikvision</span>
         <span>Dahua/Intelbras</span>
         <span>REST APIs</span>
         <span>WebSocket</span>
@@ -94,7 +93,7 @@
     <section id="projects" class="section">
       <div class="section-heading">
         <p class="eyebrow">Estudos de Caso</p>
-        <h2>Demos públicas baseadas em fluxos reais de monitoramento.</h2>
+        <h2>Módulos públicos baseados em sistemas integrados de vídeo.</h2>
       </div>
       <div class="project-grid">
         <article class="project-card">
@@ -102,7 +101,7 @@
             <span>Elevador</span>
           </div>
           <h3>Análise de Permanência em Elevadores</h3>
-          <p>ROI, duração de track de pessoa, limite de permanência, cooldown, payload de evento e saúde de câmera no contexto Dahua/Intelbras.</p>
+          <p>Módulo de detecção para elevadores com ROI, track de pessoa, limite de permanência, evento e saúde de câmera.</p>
           <a href="https://github.com/Elineison/elevator-dwell-analytics">Repositório</a>
         </article>
 
@@ -111,7 +110,7 @@
             <span>Carona</span>
           </div>
           <h3>Monitoramento de Acesso Carona</h3>
-          <p>Lógica de sessão para possível acesso carona/tailgating, com contagem de objetos, zonas de detecção e eventos operacionais.</p>
+          <p>Módulo de acesso carona com sessões curtas, contagem de objetos, zonas de detecção e eventos operacionais.</p>
           <a href="https://github.com/Elineison/carona-access-monitoring">Repositório</a>
         </article>
 
@@ -120,7 +119,7 @@
             <span>Calçada</span>
           </div>
           <h3>Monitoramento de Calçadas</h3>
-          <p>Monitoramento de ROI em calçadas com tracks de pessoas, regras de permanência, evidência sintética e runtime de câmera.</p>
+          <p>Módulo de calçadas com ROI, tracks de pessoas, permanência, evidência sintética e runtime de câmera.</p>
           <a href="https://github.com/Elineison/sidewalk-safety-monitoring">Repositório</a>
         </article>
 
@@ -129,7 +128,7 @@
             <span>Ops</span>
           </div>
           <h3>Painel de Saúde Operacional VMS</h3>
-          <p>Snapshot operacional para módulos de elevador, carona e calçadas em uma única família operacional, com métricas e silêncio de alerta.</p>
+          <p>Diagnóstico de servidores, workers, câmeras, módulos de detecção, métricas e silêncio de alerta.</p>
           <a href="https://github.com/Elineison/vms-ops-health-dashboard">Repositório</a>
         </article>
       </div>
@@ -143,15 +142,15 @@
       <div class="timeline">
         <div>
           <strong>Segurança Eletrônica</strong>
-          <span>16 anos com câmeras, DVRs/NVRs, controle de acesso, fluxos VMS e suporte técnico.</span>
+          <span>Câmeras, DVRs/NVRs, controle de acesso, fluxos VMS, streaming em tempo real e suporte técnico.</span>
         </div>
         <div>
           <strong>Backend e Integração</strong>
-          <span>APIs Python, runtimes de câmera, saúde de workers, fluxos de alerta e monitoramento da família Dahua/Intelbras.</span>
+          <span>APIs Python, runtimes de câmera, saúde de workers, fluxos de alerta e integrações Hikvision + Dahua/Intelbras.</span>
         </div>
         <div>
           <strong>Video Analytics</strong>
-          <span>Análise de permanência em elevadores, acesso carona, monitoramento de calçadas, detecção de objetos e validação operacional.</span>
+          <span>Análise de permanência em elevadores, acesso carona, calçadas, detecção de objetos, streams ao vivo e validação operacional.</span>
         </div>
       </div>
     </section>
