@@ -1,8 +1,8 @@
-# Portfolio Assets
+# Assets do Portfólio
 
-Use this folder for screenshots or short demo stills generated from the public-safe case studies.
+Use esta pasta para screenshots ou imagens curtas geradas a partir dos estudos de caso públicos.
 
-Suggested names:
+Nomes sugeridos:
 
 - `elevator-dwell-analytics.png`
 - `carona-access-monitoring.png`

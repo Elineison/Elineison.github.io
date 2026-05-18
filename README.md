@@ -1,10 +1,10 @@
-# Elineison Portfolio Website
+# Site de Portfólio Elineison
 
-Static GitHub Pages portfolio focused on public-safe case studies from video monitoring operations. Dahua/Intelbras is presented as one operational platform family across the demos:
+Site estático no GitHub Pages com estudos de caso públicos baseados em operações de monitoramento por vídeo. Dahua/Intelbras é apresentado como uma única família operacional em todas as demos:
 
 - Elevator Dwell Analytics
 - Carona Access Monitoring
 - Sidewalk Safety Monitoring
 - VMS Operations Health Dashboard
 
-The site is intentionally simple and directs recruiters to the repositories where the technical details live.
+O site é simples de propósito e direciona recrutadores para os repositórios, onde ficam os detalhes técnicos.
