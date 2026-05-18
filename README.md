@@ -1,6 +1,6 @@
 # Elineison Portfolio Website
 
-Static GitHub Pages portfolio focused on public-safe case studies from video monitoring operations:
+Static GitHub Pages portfolio focused on public-safe case studies from video monitoring operations. Dahua/Intelbras is presented as one operational platform family across the demos:
 
 - Elevator Dwell Analytics
 - Carona Access Monitoring
