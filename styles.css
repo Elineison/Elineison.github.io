@@ -164,27 +164,50 @@ h3 {
   color: var(--text);
 }
 
-.system-panel {
+.profile-panel {
   display: grid;
-  gap: 12px;
+  gap: 14px;
+  margin: 0;
+  align-self: center;
 }
 
-.system-panel > div {
-  padding: 18px;
+.profile-photo {
+  display: block;
+  width: 100%;
+  height: min(70vh, 620px);
+  min-height: 460px;
+  object-fit: cover;
+  object-position: 50% 28%;
   border: 1px solid var(--line);
-  background: rgba(8, 17, 31, 0.72);
+  background: #101827;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.38);
 }
 
-.system-panel span {
-  display: block;
+.profile-summary {
+  display: grid;
+  gap: 5px;
+  padding-left: 16px;
+  border-left: 3px solid var(--green);
+}
+
+.profile-summary span,
+.profile-summary small {
   color: var(--muted);
-  font-size: 13px;
 }
 
-.system-panel strong {
-  display: block;
-  margin-top: 6px;
-  font-size: 28px;
+.profile-summary span {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.profile-summary strong {
+  font-size: 24px;
+}
+
+.profile-summary small {
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .section {
@@ -324,7 +347,10 @@ h3 {
     padding-top: 42px;
   }
 
-  .system-panel,
+  .profile-panel {
+    max-width: 420px;
+  }
+
   .skill-grid,
   .project-grid,
   .split {
@@ -343,6 +369,12 @@ h3 {
 
   h2 {
     font-size: 28px;
+  }
+
+  .profile-photo {
+    height: min(112vw, 560px);
+    min-height: 360px;
+    object-position: 50% 24%;
   }
 
   .project-visual {
