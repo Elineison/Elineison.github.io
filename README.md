@@ -2,6 +2,9 @@
 
 Site estático no GitHub Pages para apresentar engenharia backend aplicada a sistemas de vídeo, VMS (Sistema de Gerenciamento de Vídeo), streaming em tempo real, módulos de detecção e análise operacional.
 
-O conteúdo representa versões públicas e sanitizadas de sistemas integrados. Aqui, VMS é tratado como a camada que centraliza câmeras, DVRs/NVRs, streams ao vivo, playback, eventos, alertas e integrações.
+## Limite entre demonstração e produção
 
-Os projetos destacados incluem demos independentes e casos públicos. A demo de gateway usa somente mídia sintética e não contém equipamentos, redes, credenciais, SDKs proprietários ou dados de ambientes profissionais.
+- **Público:** projetos de demonstração desenvolvidos de forma independente para apresentar arquitetura, backend, streaming, video analytics e observabilidade.
+- **Privado:** sistemas, código-fonte, configurações, infraestrutura, integrações e evidências usados em produção pela empresa. Eles não fazem parte deste repositório nem são publicados como amostras.
+
+Quando houver mídia real no portfólio, ela será um recorte autorizado pela empresa responsável e revisado previamente para remover ou mascarar dados pessoais, elementos de identificação, localização, telas internas e outros dados confidenciais.
