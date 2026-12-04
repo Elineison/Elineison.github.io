@@ -306,6 +306,42 @@ h3 {
   color: rgba(255, 255, 255, 0.92);
 }
 
+.evidence-section .wide-copy {
+  margin-top: 0;
+  margin-bottom: 28px;
+}
+
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.evidence-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: rgba(12, 24, 42, 0.82);
+}
+
+.evidence-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.evidence-card figcaption {
+  display: grid;
+  gap: 7px;
+  padding: 16px;
+}
+
+.evidence-card span {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
 .visual-analytics {
   background:
     linear-gradient(135deg, rgba(74, 168, 255, 0.42), rgba(61, 220, 151, 0.2)),
@@ -392,6 +428,7 @@ h3 {
 
   .skill-grid,
   .project-grid,
+  .evidence-grid,
   .split {
     grid-template-columns: 1fr;
   }
