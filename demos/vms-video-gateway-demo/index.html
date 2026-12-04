@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview independente de gateway VMS com catálogo, live view e playback sintéticos.">
+  <title>VMS Video Gateway Demo | Elineison Inacio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Preview independente · portfólio técnico</p>
+        <h1>VMS Video Gateway <span>Demo</span></h1>
+        <p>Uma representação segura de catálogo, live view e playback. Todos os dispositivos e frames abaixo são sintéticos e gerados no navegador.</p>
+      </div>
+      <a class="back" href="/">← Voltar ao portfólio</a>
+    </header>
+
+    <section class="architecture">
+      <div><strong>1. Catálogo</strong><span>Dispositivos demonstrativos</span></div>
+      <div><strong>2. Sessão</strong><span>Contrato de live e playback</span></div>
+      <div><strong>3. Player</strong><span>Frames sintéticos sequenciais</span></div>
+    </section>
+
+    <section class="console">
+      <aside class="panel">
+        <p class="eyebrow">Catálogo</p>
+        <h2>Câmeras demonstrativas</h2>
+        <div id="camera-list" class="camera-list"></div>
+        <p class="policy"><strong>Política de dados:</strong> synthetic-only. Não há câmera, IP, credencial, SDK ou gravação real.</p>
+      </aside>
+
+      <section class="panel player-panel">
+        <div class="player-head">
+          <div>
+            <p id="camera-zone" class="eyebrow">Dispositivo sintético</p>
+            <h2 id="camera-name">Entrada principal</h2>
+          </div>
+          <span id="connection" class="connection">offline</span>
+        </div>
+        <div class="viewer">
+          <img id="frame" alt="Frame sintético gerado pela demonstração">
+        </div>
+        <div class="controls">
+          <button id="live" class="primary" type="button">Iniciar ao vivo</button>
+          <button id="stop" type="button" disabled>Encerrar sessão</button>
+          <span id="frame-info">Aguardando sessão</span>
+        </div>
+        <p id="status" class="status">Selecione um fluxo para começar.</p>
+      </section>
+    </section>
+
+    <section class="panel recordings">
+      <div class="recordings-head">
+        <div>
+          <p class="eyebrow">Playback</p>
+          <h2>Trechos demonstrativos</h2>
+        </div>
+        <span class="muted">Mídia local e sintética</span>
+      </div>
+      <div id="recordings" class="recordings-list"></div>
+    </section>
+
+    <section class="disclaimer">
+      <strong>Nota de segurança:</strong> esta preview comunica a experiência e os contratos de um gateway de vídeo sem publicar código de produção, dados de clientes, rede interna, dispositivos, SDKs ou credenciais.
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
+
