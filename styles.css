@@ -241,7 +241,7 @@ h3 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 16px;
 }
 
@@ -254,6 +254,22 @@ h3 {
 .project-card p {
   color: var(--muted);
   line-height: 1.55;
+}
+
+.project-card .project-type {
+  margin: 18px 0 0;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.project-card .project-stack {
+  margin: 14px 0 0;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
 }
 
 .project-card a {
@@ -285,6 +301,13 @@ h3 {
     linear-gradient(135deg, rgba(74, 168, 255, 0.42), rgba(61, 220, 151, 0.2)),
     repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0 1px, transparent 1px 32px),
     #10243c;
+}
+
+.visual-streaming {
+  background:
+    linear-gradient(135deg, rgba(80, 227, 194, 0.34), rgba(116, 185, 255, 0.22)),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.08) 0 1px, transparent 1px 24px),
+    #102b42;
 }
 
 .visual-control {

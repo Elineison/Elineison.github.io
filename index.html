@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de Elineison Inacio: sistemas de vídeo, backend Python, VMS (Sistema de Gerenciamento de Vídeo), streaming em tempo real, Hikvision, Intelbras, módulos de detecção e análise operacional.">
-  <title>Elineison Inacio | Video Analytics e Sistemas de Vídeo</title>
+  <meta name="description" content="Portfólio de Elineison Inacio: engenharia backend para VMS, streaming, video analytics, integrações de dispositivos e observabilidade operacional.">
+  <title>Elineison Inacio | Backend, VMS e Video Analytics</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,12 +24,12 @@
   <main id="home">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">Video analytics + backend engineering</p>
-        <h1>Sistemas integrados para streaming, detecção e saúde operacional.</h1>
+        <p class="eyebrow">Backend engineering · VMS · video analytics</p>
+        <h1>Engenharia backend para vídeo, streaming e inteligência operacional.</h1>
         <p class="hero-copy">
-          Desenvolvo serviços Python/FastAPI para conectar câmeras Hikvision e Intelbras, vídeo em tempo real,
-          módulos de detecção, eventos, alertas e health checks. Quando falo em VMS, estou me referindo ao
-          Sistema de Gerenciamento de Vídeo que organiza câmeras, DVRs/NVRs, streams e integrações.
+          Desenvolvo serviços Python/FastAPI que conectam dispositivos de vídeo, streaming, eventos,
+          módulos de detecção e observabilidade. Minha atuação une a arquitetura de APIs ao contexto
+          operacional de sistemas VMS: câmeras, DVRs/NVRs, playback, alertas e integrações.
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Ver Estudos de Caso</a>
@@ -47,9 +47,9 @@
           fetchpriority="high"
         >
         <figcaption class="profile-summary">
-          <span>Sistemas de vídeo</span>
-          <strong>Backend, integrações e video analytics</strong>
-          <small>Hikvision · Intelbras · Análise operacional</small>
+          <span>Backend engineer</span>
+          <strong>VMS, integrações e video analytics</strong>
+          <small>Python · FastAPI · Streaming · Observabilidade</small>
         </figcaption>
       </figure>
     </section>
@@ -61,9 +61,9 @@
       </div>
       <p class="wide-copy">
         Minha trajetória vem da prática em operações com vídeo: câmeras, DVRs/NVRs, controle de acesso,
-        centrais de monitoramento, atendimento a ocorrências e suporte em campo. Trabalho com Hikvision
-        e Intelbras, integrando plataformas de vídeo, streams ao vivo, detecções,
-        alertas e diagnóstico operacional para portarias remotas, ambientes prediais, perímetros e outros cenários.
+        centrais de monitoramento, atendimento a ocorrências e suporte em campo. Transformo esse contexto
+        em software: APIs, workers, fluxos de eventos, players de vídeo, análises por visão computacional
+        e ferramentas de diagnóstico operacional.
       </p>
     </section>
 
@@ -91,44 +91,63 @@
 
     <section id="projects" class="section">
       <div class="section-heading">
-        <p class="eyebrow">Estudos de Caso</p>
-        <h2>Módulos públicos baseados em sistemas integrados de vídeo.</h2>
+        <p class="eyebrow">Projetos selecionados</p>
+        <h2>Demos independentes e estudos de caso de sistemas de vídeo.</h2>
       </div>
       <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-streaming">
+            <span>Gateway</span>
+          </div>
+          <p class="project-type">Demo independente</p>
+          <h3>VMS Video Gateway Demo</h3>
+          <p>Gateway executável com catálogo de dispositivos, sessão ao vivo e playback via WebSocket. Usa apenas mídia sintética gerada localmente — sem dispositivos, SDKs ou dados de ambiente profissional.</p>
+          <p class="project-stack">FastAPI · WebSockets · Streaming · JavaScript</p>
+          <a href="https://github.com/Elineison/vms-video-gateway-demo" target="_blank" rel="noreferrer">Ver demonstração no GitHub</a>
+        </article>
+
         <article class="project-card">
           <div class="project-visual visual-analytics">
             <span>Elevador</span>
           </div>
+          <p class="project-type">Video analytics</p>
           <h3>Análise de Permanência em Elevadores</h3>
-          <p>Módulo de detecção para elevadores com ROI, track de pessoa, limite de permanência, evento e saúde de câmera.</p>
-          <a href="https://github.com/Elineison/elevator-dwell-analytics">Repositório</a>
+          <p>Módulo de análise com região de interesse, rastreamento de pessoas, regra de permanência, eventos e verificação de saúde da câmera.</p>
+          <p class="project-stack">Python · FastAPI · OpenCV · YOLO</p>
+          <a href="https://github.com/Elineison/elevator-dwell-analytics" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
         <article class="project-card">
           <div class="project-visual visual-control">
             <span>Carona</span>
           </div>
+          <p class="project-type">Controle de acesso</p>
           <h3>Monitoramento de Acesso Carona</h3>
-          <p>Módulo de acesso carona com sessões curtas, contagem de objetos, zonas de detecção e eventos operacionais.</p>
-          <a href="https://github.com/Elineison/carona-access-monitoring">Repositório</a>
+          <p>Detecção de acesso simultâneo não autorizado em clausuras, com sessões, zonas de análise, contagem de objetos, eventos e health checks.</p>
+          <p class="project-stack">Python · FastAPI · PostgreSQL · Eventos</p>
+          <a href="https://github.com/Elineison/carona-access-monitoring" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
         <article class="project-card">
           <div class="project-visual visual-gateway">
             <span>Calçada</span>
           </div>
+          <p class="project-type">Segurança perimetral</p>
           <h3>Monitoramento de Calçadas</h3>
-          <p>Módulo de calçadas com ROI, tracks de pessoas, permanência, evidência sintética e runtime de câmera.</p>
-          <a href="https://github.com/Elineison/sidewalk-safety-monitoring">Repositório</a>
+          <p>Análise de áreas externas com regiões de interesse, rastreamento de pessoas, permanência, evidência sintética e runtime de câmera.</p>
+          <p class="project-stack">Python · OpenCV · YOLO · Runtime de vídeo</p>
+          <a href="https://github.com/Elineison/sidewalk-safety-monitoring" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
         <article class="project-card">
           <div class="project-visual visual-ops">
             <span>Ops</span>
           </div>
+          <p class="project-type">Observabilidade</p>
           <h3>Painel de Saúde Operacional VMS</h3>
-          <p>Diagnóstico de servidores, workers, câmeras, módulos de detecção, métricas e silêncio de alerta.</p>
-          <a href="https://github.com/Elineison/vms-ops-health-dashboard">Repositório</a>
+          <p>Painel para diagnóstico de serviços, workers, câmeras, módulos de detecção, métricas, alertas e períodos de silêncio operacional.</p>
+          <p class="project-stack">FastAPI · Health checks · Métricas · Observabilidade</p>
+          <a href="https://github.com/Elineison/vms-ops-health-dashboard" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
       </div>
     </section>
@@ -156,7 +175,7 @@
 
     <section id="contact" class="section contact">
       <p class="eyebrow">Contato</p>
-      <h2>Aberto a oportunidades em backend, computer vision e sistemas de análise por vídeo.</h2>
+        <h2>Aberto a oportunidades em engenharia backend, VMS, video analytics e integrações de vídeo.</h2>
       <div class="hero-actions">
         <a class="button primary" href="https://github.com/Elineison">GitHub</a>
         <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
