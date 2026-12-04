@@ -122,11 +122,10 @@
           <div class="project-visual visual-control">
             <span>Carona</span>
           </div>
-          <p class="project-type">Sistema profissional · demonstração pública</p>
+          <p class="project-type">Sistema profissional · código privado</p>
           <h3>Monitoramento de Acesso Carona</h3>
           <p>Analisa uma câmera após uma abertura autorizada, contabiliza cruzamentos e valida uma entrada adicional antes de gerar ocorrência e evidência. O processamento é distribuído em instâncias independentes, com recebimento por HTTP e RabbitMQ Stream, deduplicação e fila persistente.</p>
           <p class="project-stack">Python · FastAPI · Visão computacional · RabbitMQ · Eventos</p>
-          <a href="https://github.com/Elineison/carona-access-monitoring" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
         <article class="project-card">
@@ -156,9 +155,9 @@
     <section class="section split">
       <div><p class="eyebrow">Arquitetura</p><h2>Coordenação central, operação distribuída.</h2></div>
       <div class="timeline">
-        <div><strong>Central VMS</strong><span>Catálogo e visão agregada de servidores, dispositivos, câmeras e alertas; coordenação administrativa e acesso aos sistemas.</span></div>
+        <div><strong>Catálogo de vídeo</strong><span>Consulta de dispositivos e acesso aos fluxos de visualização ao vivo e gravações.</span></div>
         <div><strong>Serviços independentes</strong><span>Streaming e analytics operam em processos próprios, com configurações e interfaces locais. O isolamento limita o impacto de falhas entre componentes.</span></div>
-        <div><strong>Operação e observabilidade</strong><span>Saúde de serviços, métricas e resultados apresentados para suporte e gestão, com atenção à continuidade e ao diagnóstico.</span></div>
+        <div><strong>Operação e observabilidade</strong><span>Prometheus e Grafana reúnem métricas e saúde dos serviços para acompanhamento e diagnóstico.</span></div>
       </div>
     </section>
 
