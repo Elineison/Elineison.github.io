@@ -256,6 +256,26 @@ h3 {
   line-height: 1.55;
 }
 
+.avm-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, 285px);
+  align-items: center;
+  gap: clamp(18px, 4vw, 56px);
+  padding: clamp(18px, 3vw, 36px);
+  margin: 20px 0;
+}
+
+.avm-feature video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 506 / 598;
+}
+
+@media (max-width: 660px) {
+  .avm-feature { grid-template-columns: 1fr; }
+  .avm-feature video { max-width: 285px; margin-inline: auto; }
+}
+
 .project-card .project-type {
   margin: 18px 0 0;
   color: var(--green);

@@ -95,6 +95,20 @@
         <h2>Trabalho em sistemas de vídeo e analytics.</h2>
       </div>
       <p class="wide-copy">Os casos abaixo descrevem soluções profissionais. Seus sistemas de produção são privados; os links levam a projetos públicos de demonstração, quando disponíveis.</p>
+      <article id="avm" class="project-card avm-feature">
+        <div>
+          <p class="project-type">Projeto autoral com código público</p>
+          <h3>AVM · Análise de vídeo para monitoramento</h3>
+          <p>No AVM, o operador define qual área da imagem observar e por quanto tempo um grupo precisa permanecer nela para gerar um alerta.</p>
+          <p>A gravação mostra a configuração da regra na interface real do projeto. Em uma execução local sem câmeras conectadas, ativo a regra de grupo e ajusto o limiar para duas pessoas por 45 segundos.</p>
+          <p class="project-stack">Python · FastAPI · OpenCV · WebSocket</p>
+          <a href="https://github.com/Elineison/portfolio-vms-analytics-demo">Explorar código e testes do AVM</a>
+        </div>
+        <video controls muted playsinline preload="metadata" poster="assets/avm-regras.png" aria-label="Configuração da regra de permanência no AVM em seis segundos">
+          <source src="assets/avm-regras.webm" type="video/webm">
+          <a href="assets/avm-regras.webm">Abrir a gravação da interface</a>
+        </video>
+      </article>
       <div class="project-grid">
         <article class="project-card">
           <div class="project-visual visual-streaming">
@@ -153,7 +167,7 @@
     </section>
 
     <section class="section split">
-      <div><p class="eyebrow">Arquitetura</p><h2>Coordenação central, operação distribuída.</h2></div>
+      <div><p class="eyebrow">Arquitetura</p><h2>Serviços distribuídos e observabilidade.</h2></div>
       <div class="timeline">
         <div><strong>Catálogo de vídeo</strong><span>Consulta de dispositivos e acesso aos fluxos de visualização ao vivo e gravações.</span></div>
         <div><strong>Serviços independentes</strong><span>Streaming e analytics operam em processos próprios, com configurações e interfaces locais. O isolamento limita o impacto de falhas entre componentes.</span></div>
