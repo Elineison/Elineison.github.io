@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfólio de Elineison Inacio: engenharia backend para VMS, streaming, video analytics, integrações de dispositivos e observabilidade operacional.">
-  <title>Elineison Inacio | Backend, VMS e Video Analytics</title>
+  <meta name="description" content="Portfólio de Elineison Inacio, desenvolvedor backend Python: APIs, integrações, sistemas distribuídos, processamento de eventos e observabilidade.">
+  <title>Elineison Inacio | Desenvolvedor Backend Python</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,12 +24,12 @@
   <main id="home">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">Backend engineering · VMS · video analytics</p>
-        <h1>Engenharia backend para vídeo, streaming e inteligência operacional.</h1>
+        <p class="eyebrow">Desenvolvedor backend · Python · Integrações</p>
+        <h1>Backend para conectar sistemas e resolver problemas reais.</h1>
         <p class="hero-copy">
-          Desenvolvo serviços Python/FastAPI que conectam dispositivos de vídeo, streaming, eventos,
-          módulos de detecção e observabilidade. Minha atuação une a arquitetura de APIs ao contexto
-          operacional de sistemas VMS: câmeras, DVRs/NVRs, playback, alertas e integrações.
+          Desenvolvo APIs, integrações, processamento de eventos e serviços distribuídos em Python.
+          Minha experiência inclui um ecossistema VMS com streaming, analytics e observabilidade:
+          trabalho que reúne integração com dispositivos, confiabilidade e operação em produção.
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#projects">Ver Estudos de Caso</a>
@@ -47,9 +47,9 @@
           fetchpriority="high"
         >
         <figcaption class="profile-summary">
-          <span>Backend engineer</span>
-          <strong>VMS, integrações e video analytics</strong>
-          <small>Python · FastAPI · Streaming · Observabilidade</small>
+          <span>Desenvolvedor backend</span>
+          <strong>APIs, integrações e sistemas distribuídos</strong>
+          <small>Python · FastAPI · Eventos · Observabilidade</small>
         </figcaption>
       </figure>
     </section>
@@ -92,28 +92,26 @@
     <section id="projects" class="section">
       <div class="section-heading">
         <p class="eyebrow">Projetos selecionados</p>
-        <h2>Demos independentes e estudos de caso de sistemas de vídeo.</h2>
+        <h2>Trabalho em sistemas de vídeo e analytics.</h2>
       </div>
+      <p class="wide-copy">Os casos abaixo descrevem soluções profissionais. Seus sistemas de produção são privados; os links levam a projetos públicos de demonstração, quando disponíveis.</p>
       <div class="project-grid">
         <article class="project-card">
           <div class="project-visual visual-streaming">
             <span>Gateway</span>
           </div>
-          <p class="project-type">Demo independente</p>
-          <h3>VMS Video Gateway Demo</h3>
-          <p>Gateway executável com catálogo de dispositivos, sessão ao vivo e playback via WebSocket. Usa apenas mídia sintética gerada localmente — sem dispositivos, SDKs ou dados de ambiente profissional.</p>
-          <p class="project-stack">FastAPI · WebSockets · Streaming · JavaScript</p>
-          <div class="project-links">
-            <a href="/demos/vms-video-gateway-demo/">Abrir demonstração</a>
-            <a href="https://github.com/Elineison/Elineison.github.io/tree/main/demos/vms-video-gateway-demo" target="_blank" rel="noreferrer">Ver código da preview</a>
-          </div>
+          <p class="project-type">Sistema profissional · código privado</p>
+          <h3>Gateway de vídeo: ao vivo e playback</h3>
+          <p>Gateway integrado a SDKs nativos de Hikvision e Intelbras, com workers separados por fabricante. Disponibiliza catálogo, visualização ao vivo, busca de gravações, reprodução por período e exportação para aplicações consumidoras.</p>
+          <p>O fluxo usa WebSockets para frames e progresso; sessões ao vivo têm limite de duração, enquanto o playback é delimitado pelo intervalo solicitado.</p>
+          <p class="project-stack">Python · FastAPI · SDKs nativos · WebSockets · MySQL</p>
         </article>
 
         <article class="project-card">
           <div class="project-visual visual-analytics">
             <span>Elevador</span>
           </div>
-          <p class="project-type">Video analytics</p>
+          <p class="project-type">Sistema profissional · demonstração pública</p>
           <h3>Análise de Permanência em Elevadores</h3>
           <p>Módulo de análise com região de interesse, rastreamento de pessoas, regra de permanência, eventos e verificação de saúde da câmera.</p>
           <p class="project-stack">Python · FastAPI · OpenCV · YOLO</p>
@@ -124,10 +122,10 @@
           <div class="project-visual visual-control">
             <span>Carona</span>
           </div>
-          <p class="project-type">Controle de acesso</p>
+          <p class="project-type">Sistema profissional · demonstração pública</p>
           <h3>Monitoramento de Acesso Carona</h3>
-          <p>Detecção de acesso simultâneo não autorizado em clausuras, com sessões, zonas de análise, contagem de objetos, eventos e health checks.</p>
-          <p class="project-stack">Python · FastAPI · PostgreSQL · Eventos</p>
+          <p>Analisa uma câmera após uma abertura autorizada, contabiliza cruzamentos e valida uma entrada adicional antes de gerar ocorrência e evidência. O processamento é distribuído em instâncias independentes, com recebimento por HTTP e RabbitMQ Stream, deduplicação e fila persistente.</p>
+          <p class="project-stack">Python · FastAPI · Visão computacional · RabbitMQ · Eventos</p>
           <a href="https://github.com/Elineison/carona-access-monitoring" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
@@ -146,12 +144,21 @@
           <div class="project-visual visual-ops">
             <span>Ops</span>
           </div>
-          <p class="project-type">Observabilidade</p>
+          <p class="project-type">Sistema profissional · demonstração pública</p>
           <h3>Painel de Saúde Operacional VMS</h3>
-          <p>Painel para diagnóstico de serviços, workers, câmeras, módulos de detecção, métricas, alertas e períodos de silêncio operacional.</p>
-          <p class="project-stack">FastAPI · Health checks · Métricas · Observabilidade</p>
+          <p>Camada independente de observabilidade para serviços de vídeo e analytics, com painéis operacionais e executivos, métricas de desempenho e consulta de resultados. A coleta consulta fontes existentes sem interferir nos runtimes analíticos.</p>
+          <p class="project-stack">Grafana · Prometheus · PostgreSQL · Linux</p>
           <a href="https://github.com/Elineison/vms-ops-health-dashboard" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div><p class="eyebrow">Arquitetura</p><h2>Coordenação central, operação distribuída.</h2></div>
+      <div class="timeline">
+        <div><strong>Central VMS</strong><span>Catálogo e visão agregada de servidores, dispositivos, câmeras e alertas; coordenação administrativa e acesso aos sistemas.</span></div>
+        <div><strong>Serviços independentes</strong><span>Streaming e analytics operam em processos próprios, com configurações e interfaces locais. O isolamento limita o impacto de falhas entre componentes.</span></div>
+        <div><strong>Operação e observabilidade</strong><span>Saúde de serviços, métricas e resultados apresentados para suporte e gestão, com atenção à continuidade e ao diagnóstico.</span></div>
       </div>
     </section>
 
@@ -187,7 +194,7 @@
 
     <section id="contact" class="section contact">
       <p class="eyebrow">Contato</p>
-        <h2>Aberto a oportunidades em engenharia backend, VMS, video analytics e integrações de vídeo.</h2>
+        <h2>Aberto a oportunidades em desenvolvimento backend e integração de sistemas, em diferentes setores.</h2>
       <div class="hero-actions">
         <a class="button primary" href="https://github.com/Elineison">GitHub</a>
         <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
