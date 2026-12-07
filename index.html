@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfólio de Elineison Inacio, desenvolvedor backend Python: APIs, integrações, sistemas distribuídos, processamento de eventos e observabilidade.">
-  <title>Elineison Inacio | Desenvolvedor Backend Python</title>
+  <title>Elineison Inacio | Desenvolvedor de Sistemas</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,7 +16,6 @@
       <a href="#about">Sobre</a>
       <a href="#skills">Competências</a>
       <a href="#projects">Projetos</a>
-      <a href="#experience">Experiência</a>
       <a href="#contact">Contato</a>
     </nav>
   </header>
@@ -24,15 +23,11 @@
   <main id="home">
     <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">Desenvolvedor backend · Python · Integrações</p>
-        <h1>Backend para conectar sistemas e resolver problemas reais.</h1>
-        <p class="hero-copy">
-          Desenvolvo APIs, integrações, processamento de eventos e serviços distribuídos em Python.
-          Minha experiência inclui um ecossistema VMS com streaming, analytics e observabilidade:
-          trabalho que reúne integração com dispositivos, confiabilidade e operação em produção.
-        </p>
+        <p class="eyebrow">Elineison Inacio · Portfólio de desenvolvimento</p>
+        <h1>Desenvolvedor de sistemas</h1>
+        <p class="hero-copy">Desenvolvo APIs e integrações em Python e TypeScript. Neste portfólio, mostro como implementei o back-end de uma plataforma educacional, conectei gravadores de fabricantes diferentes e transformei eventos de vídeo em alertas para operadores.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Ver Estudos de Caso</a>
+          <a class="button primary" href="#projects">Explorar projetos</a>
           <a class="button secondary" href="https://github.com/Elineison">GitHub</a>
           <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
         </div>
@@ -49,68 +44,26 @@
         <figcaption class="profile-summary">
           <span>Desenvolvedor backend</span>
           <strong>APIs, integrações e sistemas distribuídos</strong>
-          <small>Python · FastAPI · Eventos · Observabilidade</small>
+          <small>Python · TypeScript · PostgreSQL</small>
         </figcaption>
       </figure>
-    </section>
-
-    <section id="about" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Sobre</p>
-        <h2>Da operação com vídeo para sistemas backend.</h2>
-      </div>
-      <p class="wide-copy">
-        Minha trajetória vem da prática em operações com vídeo: câmeras, DVRs/NVRs, controle de acesso,
-        centrais de monitoramento, atendimento a ocorrências e suporte em campo. Transformo esse contexto
-        em software: APIs, workers, fluxos de eventos, players de vídeo, análises por visão computacional
-        e ferramentas de diagnóstico operacional.
-      </p>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-heading">
-        <p class="eyebrow">Competências</p>
-        <h2>Tecnologias que uso em sistemas práticos.</h2>
-      </div>
-      <div class="skill-grid">
-        <span>Python</span>
-        <span>FastAPI</span>
-        <span>OpenCV</span>
-        <span>Fluxos YOLO</span>
-        <span>Video Analytics</span>
-        <span>Hikvision</span>
-        <span>Intelbras</span>
-        <span>REST APIs</span>
-        <span>WebSocket</span>
-        <span>SQLite</span>
-        <span>Linux</span>
-        <span>systemd</span>
-        <span>Observabilidade</span>
-      </div>
     </section>
 
     <section id="projects" class="section">
       <div class="section-heading">
         <p class="eyebrow">Projetos selecionados</p>
-        <h2>Trabalho em sistemas de vídeo e analytics.</h2>
+        <h2>Sistemas que desenvolvi</h2>
       </div>
-      <p class="wide-copy">Os casos abaixo descrevem soluções profissionais. Seus sistemas de produção são privados; os links levam a projetos públicos de demonstração, quando disponíveis.</p>
-      <article id="avm" class="project-card avm-feature">
-        <div>
-          <p class="project-type">Projeto autoral com código público</p>
-          <h3>AVM · Análise de vídeo para monitoramento</h3>
-          <p>No AVM, o operador define qual área da imagem observar e por quanto tempo um grupo precisa permanecer nela para gerar um alerta.</p>
-          <p>A gravação mostra a configuração da regra na interface real do projeto. Em uma execução local sem câmeras conectadas, ativo a regra de grupo e ajusto o limiar para duas pessoas por 45 segundos.</p>
-          <p class="project-stack">Python · FastAPI · OpenCV · WebSocket</p>
-          <a href="https://github.com/Elineison/portfolio-vms-analytics-demo">Explorar código e testes do AVM</a>
-        </div>
-        <video controls muted playsinline preload="metadata" poster="assets/avm-regras.png" aria-label="Configuração da regra de permanência no AVM em seis segundos">
-          <source src="assets/avm-regras.webm" type="video/webm">
-          <a href="assets/avm-regras.webm">Abrir a gravação da interface</a>
-        </video>
-      </article>
+
       <div class="project-grid">
-        <article class="project-card">
+        <article id="checklist" class="project-card">
+          <p class="project-type">Plataforma educacional · Desenvolvimento em equipe</p>
+          <h3>Checklist de Missões</h3>
+          <p>A Escola de Empreendedores precisava de uma API que pudesse atender interfaces web e mobile. Na imersão do Instituto Atlântico, desenvolvi endpoints REST, implementei autenticação e autorização e modelei a persistência com Prisma e PostgreSQL.</p>
+          <p>Documentei os contratos com Swagger para que a equipe de interface pudesse integrar a plataforma.</p>
+          <p class="project-stack">Node.js · TypeScript · PostgreSQL · Prisma · Swagger</p>
+        </article>
+        <article id="gateway" class="project-card">
           <div class="project-visual visual-streaming">
             <span>Gateway</span>
           </div>
@@ -121,21 +74,17 @@
           <p class="project-stack">Python · FastAPI · SDKs nativos · WebSockets · MySQL</p>
         </article>
 
-        <article class="project-card">
-          <div class="project-visual visual-analytics">
-            <span>Elevador</span>
-          </div>
+        <article id="elevadores" class="project-card">
+          <a class="project-shot" href="assets/elevadores-config.png" aria-label="Ampliar a captura: Parâmetros de permanência por câmera"><img src="assets/elevadores-config.png" alt="Parâmetros de permanência por câmera" loading="lazy"></a>
           <p class="project-type">Sistema profissional · demonstração pública</p>
           <h3>Análise de Permanência em Elevadores</h3>
-          <p>Módulo de análise com região de interesse, rastreamento de pessoas, regra de permanência, eventos e verificação de saúde da câmera.</p>
+          <p>Quanto tempo uma pessoa permaneceu na cabine? O sistema acompanha a região configurada e tolera perdas breves da detecção. O painel mostra os ajustes de tempo, confiança e área que o operador pode definir por câmera.</p>
           <p class="project-stack">Python · FastAPI · OpenCV · YOLO</p>
           <a href="https://github.com/Elineison/elevator-dwell-analytics" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
 
-        <article class="project-card">
-          <div class="project-visual visual-control">
-            <span>Carona</span>
-          </div>
+        <article id="carona" class="project-card">
+          <a class="project-shot" href="assets/carona-config.png" aria-label="Ampliar a captura: Linha de passagem e sentido de entrada"><img src="assets/carona-config.png" alt="Linha de passagem e sentido de entrada" loading="lazy"></a>
           <p class="project-type">Sistema profissional · código privado</p>
           <h3>Monitoramento de Acesso Carona</h3>
           <p>Analisa uma câmera após uma abertura autorizada, contabiliza cruzamentos e valida uma entrada adicional antes de gerar ocorrência e evidência. O processamento é distribuído em instâncias independentes, com recebimento por HTTP e RabbitMQ Stream, deduplicação e fila persistente.</p>
@@ -164,38 +113,30 @@
           <a href="https://github.com/Elineison/vms-ops-health-dashboard" target="_blank" rel="noreferrer">Ver repositório</a>
         </article>
       </div>
+      <article id="avm" class="project-card avm-feature">
+        <div>
+          <p class="project-type">Projeto autoral com código público</p>
+          <h3>AVM · Análise de vídeo para monitoramento</h3>
+          <p>No AVM, o operador define qual área da imagem observar e por quanto tempo um grupo precisa permanecer nela para gerar um alerta.</p>
+          <p>A gravação mostra a configuração da regra na interface real do projeto. Em uma execução local sem câmeras conectadas, ativo a regra de grupo e ajusto o limiar para duas pessoas por 45 segundos.</p>
+          <p class="project-stack">Python · FastAPI · OpenCV · WebSocket</p>
+          <a href="https://github.com/Elineison/portfolio-vms-analytics-demo">Explorar código e testes do AVM</a>
+        </div>
+        <video controls muted playsinline preload="metadata" poster="assets/avm-regras.png" aria-label="Configuração da regra de permanência no AVM em seis segundos">
+          <source src="assets/avm-regras.webm" type="video/webm">
+          <a href="assets/avm-regras.webm">Abrir a gravação da interface</a>
+        </video>
+      </article>
     </section>
 
-    <section class="section split">
-      <div><p class="eyebrow">Arquitetura</p><h2>Serviços distribuídos e observabilidade.</h2></div>
-      <div class="timeline">
-        <div><strong>Catálogo de vídeo</strong><span>Consulta de dispositivos e acesso aos fluxos de visualização ao vivo e gravações.</span></div>
-        <div><strong>Serviços independentes</strong><span>Streaming e analytics operam em processos próprios, com configurações e interfaces locais. O isolamento limita o impacto de falhas entre componentes.</span></div>
-        <div><strong>Operação e observabilidade</strong><span>Prometheus e Grafana reúnem métricas e saúde dos serviços para acompanhamento e diagnóstico.</span></div>
-      </div>
+    <section id="skills" class="section">
+      <div class="section-heading"><h2>Competências técnicas</h2></div>
+      <p class="wide-copy">Python, FastAPI, Node.js e TypeScript para APIs. PostgreSQL e Prisma para persistência. WebSockets e RabbitMQ para vídeo e eventos. OpenCV para visão computacional. Prometheus e Grafana para acompanhar serviços em Linux.</p>
     </section>
-
-    <section id="experience" class="section split">
-      <div>
-        <p class="eyebrow">Experiência</p>
-        <h2>Conhecimento de campo com entrega de software.</h2>
-      </div>
-      <div class="timeline">
-        <div>
-          <strong>Sistemas de Vídeo</strong>
-          <span>Câmeras, DVRs/NVRs, controle de acesso, fluxos de vídeo, streaming em tempo real e suporte técnico.</span>
-        </div>
-        <div>
-          <strong>Backend e Integração</strong>
-          <span>APIs Python, runtimes de câmera, saúde de workers, fluxos de alerta e integrações Hikvision e Intelbras.</span>
-        </div>
-        <div>
-          <strong>Video Analytics</strong>
-          <span>Análise de permanência em elevadores, acesso carona, calçadas, detecção de objetos, streams ao vivo e validação operacional.</span>
-        </div>
-      </div>
+    <section id="about" class="section">
+      <div class="section-heading"><h2>Formação e trajetória</h2></div>
+      <p class="wide-copy">Sou formado em Análise e Desenvolvimento de Sistemas pela UNIASSELVI. Trabalhei com instalação e suporte em campo antes de desenvolver software. Hoje, levo essa experiência para o desenho de APIs, os testes de integração e a operação dos sistemas que entrego.</p>
     </section>
-
     <section id="contact" class="section contact">
       <p class="eyebrow">Contato</p>
         <h2>Aberto a oportunidades em desenvolvimento backend e integração de sistemas, em diferentes setores.</h2>
