@@ -27,7 +27,8 @@
         <h1>Desenvolvedor de sistemas</h1>
         <p class="hero-copy">Desenvolvo APIs e integrações em Python e TypeScript. Neste portfólio, mostro como implementei o back-end de uma plataforma educacional, conectei gravadores de fabricantes diferentes e transformei eventos de vídeo em alertas para operadores.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explorar projetos</a>
+          <a class="button primary" href="#alertas">Ver os alertas em vídeo</a>
+          <a class="button secondary" href="#projects">Explorar projetos</a>
           <a class="button secondary" href="https://github.com/Elineison">GitHub</a>
           <a class="button secondary" href="https://www.linkedin.com/in/elineison-inacio-de-sousa/">LinkedIn</a>
         </div>
@@ -49,6 +50,33 @@
       </figure>
     </section>
 
+    <section id="alertas" class="section" aria-labelledby="alertas-title">
+      <div class="section-heading">
+        <p class="eyebrow">Visão computacional em produção</p>
+        <h2 id="alertas-title">O instante em que a análise gera um alerta</h2>
+      </div>
+      <p class="wide-copy">Dois recortes de gravações reais, com quatro segundos cada. Os textos e contadores vêm dos quadros originais. Os contornos de rastreamento foram extraídos e redesenhados sobre um fundo anonimizado.</p>
+      <div class="alert-gallery">
+        <article class="alert-example">
+          <h3>Acesso Carona</h3>
+          <video controls playsinline muted preload="metadata" poster="assets/carona-alerta.png" aria-label="Acesso autorizado muda para alerta após uma entrada adicional">
+            <source src="assets/carona-alerta.mp4" type="video/mp4">
+            <a href="assets/carona-alerta.mp4">Abrir vídeo do Acesso Carona</a>
+          </video>
+          <p>A entrada autorizada abre a análise. O contador passa de uma para duas entradas e, aos 17,8 segundos da sessão, o painel exibe “ALERTA CARONA”.</p>
+          <a href="assets/carona-alerta.png">Ampliar quadro do alerta</a>
+        </article>
+        <article class="alert-example">
+          <h3>Permanência em elevadores</h3>
+          <video controls playsinline muted preload="metadata" poster="assets/elevador-alerta.png" aria-label="O cronômetro de permanência chega a dois minutos e dois segundos e o alerta é disparado">
+            <source src="assets/elevador-alerta.mp4" type="video/mp4">
+            <a href="assets/elevador-alerta.mp4">Abrir vídeo do elevador</a>
+          </video>
+          <p>O cronômetro acompanha a permanência na cabine. Ao marcar 02:02, o painel muda de “MONITORAMENTO” para “ALERTA DISPARADO” e continua contando.</p>
+          <a href="assets/elevador-alerta.png">Ampliar quadro do alerta</a>
+        </article>
+      </div>
+    </section>
     <section id="projects" class="section">
       <div class="section-heading">
         <p class="eyebrow">Projetos selecionados</p>
