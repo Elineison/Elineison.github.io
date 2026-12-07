@@ -457,5 +457,4 @@ h3 {
 }
 .alert-example h3 { margin: 0 0 16px; }
 .alert-example video { display: block; width: 100%; aspect-ratio: 800 / 412; background: #101824; }
-.alert-example p { color: var(--muted); line-height: 1.6; }
 .alert-example a { color: var(--green); font-weight: 700; }
